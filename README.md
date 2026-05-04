@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# Inventory-System
-This is a **Mini SaaS Style** Order and Inventory Management System developed as a technical assessment for the Junior Full-Stack Developer
-=======
 # 🛒 Nordic Multi-User Order & Inventory System
 
 This is a **Mini SaaS Style** Order and Inventory Management System developed as a technical assessment for the Junior Full-Stack Developer position at **Nordic Group Limited**.
@@ -91,4 +87,3 @@ Alternatively, you can use these pre-seeded accounts after running `php artisan 
 Visit: [https://code.zakerxa.com](https://code.zakerxa.com)
 
 ```
->>>>>>> 175f6a7 (Initial commit)
