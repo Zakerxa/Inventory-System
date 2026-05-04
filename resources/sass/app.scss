@@ -1,0 +1,66 @@
+// Fonts
+@import url("https://fonts.bunny.net/css?family=Nunito");
+// Variables
+@import "variables";
+// Bootstrap
+@import "bootstrap/scss/bootstrap";
+* {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --font: "Inter", sans-serif;
+    --primary: #8642de;
+    --secondary: #ffd32b;
+    --bg: #f9f5ff;
+}
+
+.c-default {
+    color: $default-color;
+}
+
+.bg-default {
+    background: $default-background;
+}
+
+.divider {
+    min-height: 15vh;
+}
+
+.loading {
+    z-index: 10;
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+}
+
+.v-enter-active,
+.v-leave-active {
+    transition: opacity 0.5s ease;
+}
+
+.v-enter-from,
+.v-leave-to {
+    opacity: 0;
+}
+
+.bounce-enter-active {
+    animation: bounce-in 0.5s;
+}
+
+.bounce-leave-active {
+    animation: bounce-in 0.5s reverse;
+}
+
+@keyframes bounce-in {
+    0% {
+        transform: scale(0);
+    }
+    50% {
+        transform: scale(1.25);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
